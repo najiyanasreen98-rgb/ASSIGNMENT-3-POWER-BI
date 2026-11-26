@@ -12,5 +12,5 @@ Selected the Join Kind:Left Outer: Keep all rows from the first table.Then renam
 In the ‘Orders Data’ table,Sorted the orders by Order Date in descending order to analyze recent trends and filtered the column state to get the orders based in Tamilnadu for regional analysis.
 Duplicated the “Order Details” table by clicking on reference and calculated the count of each Order ID by group by feature     In the transform tab.,given the operation "count rows" and named "order count"for the column table name not changed.
 Duplicated the “Sales Target” table and aggregated the total target amount by Month of Order Date using add column and group by functions ,named the column "Target Amount",table name not changed.
-Established a relationship between the “List of Orders” and “Order Details” tables using the ‘Order ID’ column from modelling ,(many to many )
+Established a relationship between the “List of Orders” and “Order Details” tables using the ‘Order ID’ column from modelling ,(one to many )
 Build a relationship between the “Order Details” and “Sales Target” tables based on the ‘Category’ column(many to many). Clicked "Manage relationships" and ensured this relationship is active.
